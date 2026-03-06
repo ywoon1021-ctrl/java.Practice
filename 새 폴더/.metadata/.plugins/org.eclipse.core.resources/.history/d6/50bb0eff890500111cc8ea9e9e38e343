@@ -1,0 +1,12 @@
+package com.ky.product;
+
+public class Printer extends Product{
+
+	public Printer() {
+		super();
+	}
+
+	
+	
+	
+}

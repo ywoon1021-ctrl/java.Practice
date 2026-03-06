@@ -1,0 +1,13 @@
+// Singleton pattern (객체를 유일하게 하나마나 만들어쓰고 싶을때)
+public class SMain {
+	public static void main(String[] args) {
+		
+		// 자기 자신 : 이름, 나이
+		Me me = Me.getMe();
+		System.out.println(me);
+		
+		Me me2 = Me.getMe();
+		System.out.println(me);
+		
+	}
+}

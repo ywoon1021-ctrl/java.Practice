@@ -1,0 +1,16 @@
+
+public class Doctor {
+
+	public void act1(Geust guest) {
+		// 손님한테 정보 묻기
+		// 검사하려면 정보가 필요 하니까.
+		System.out.println("정보 좀 주세요(이름, 키, 체중)");
+		// 손님의 본인 정보를 이용 하여 대답 가능
+guest.act2();
+		
+	}
+
+	
+	
+	
+}

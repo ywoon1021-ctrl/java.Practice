@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;ME&apos; to &apos;Me&apos;&#x0D;&#x0A;- Original project: &apos;22_OOP_Singleton&apos;&#x0D;&#x0A;- Original element: &apos;ME&apos;&#x0D;&#x0A;- Renamed element: &apos;Me&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;ME&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;{ME.java[ME" matchStrategy="1" name="Me" qualified="false" references="true" similarDeclarations="false" stamp="1770606945140" textual="false" version="1.0"/>
+</session>

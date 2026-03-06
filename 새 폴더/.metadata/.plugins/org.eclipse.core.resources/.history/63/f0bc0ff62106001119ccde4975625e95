@@ -1,0 +1,29 @@
+import java.util.HashSet;
+
+public class CMain04 {
+	public static void main(String[] args) {
+		
+	
+	// List 계열 	-ArrayList 	: 가변 배열
+	// Set 계열 	- Hashset	: 가변 배열 , 중복 자동 제거, 순서 랜덤
+	
+	 HashSet<Integer> hs = new HashSet<Integer>();
+	 hs.add(10);
+	 hs.add(20);
+	 hs.add(30);
+	 hs.add(10);
+	 hs.add(20);
+	 hs.add(30);
+	 hs.add(10);
+	 hs.add(20);
+	 hs.add(30);
+	 
+	 System.out.println(hs.size());
+	 // 중복 자동 제거
+
+	for (Integer i : hs) {
+		System.out.println(i);
+	}
+	
+	}
+}

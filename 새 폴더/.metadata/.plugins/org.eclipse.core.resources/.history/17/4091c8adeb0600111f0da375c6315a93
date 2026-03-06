@@ -1,0 +1,33 @@
+import java.io.InputStream;
+import java.io.InputStreamReader;
+import java.net.URL;
+
+import javax.net.ssl.HttpsURLConnection;
+
+public class NMain {
+	public static void main(String[] args) {
+
+		// rr21wuQGIG2wUz8tkItJ
+		// AUBmGRQGzp
+
+		// https://openapi.naver.com/v1/search/book.json?query=영어
+
+		// ?query=영어
+
+		String url = "https://openapi.naver.com/v1/search/book.json?query=wisky";
+
+		try {
+			URL u = new URL(url);
+			HttpsURLConnection huc = (HttpsURLConnection) u.openConnection();
+
+			 InputStream is = huc.getInputStream();
+			InputStreamReader isr = new InputStreamReader(is, "utf-8");
+		} catch (Exception e) {
+			e.printStackTrace();
+			
+			
+		}catch (Exception e) {
+			e.printStackTrace();
+			}
+	}
+}

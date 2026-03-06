@@ -1,0 +1,50 @@
+import java.awt.Frame;
+import java.util.Scanner;
+
+public class IMain03 {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+
+		int num = 0;
+		while (true) {
+
+			System.out.println("주문해주세요");
+			System.out.println("1. 에스프레소 2.카페라떼 3.바닐라라떼 4. 프라프치노 5. 돈이 모자라요..");
+			num = sc.nextInt();
+
+			if (num < 1 || num > 5) {
+				System.err.println(" 없는 메뉴");
+				continue;
+			}
+
+			if (num == 1) {
+
+				Espresso espresso = new Espresso();
+				espresso.name();
+				espresso.price();
+				
+			} else if (num == 2) {
+				Cafe_latte cafe_latte = new Cafe_latte();
+				cafe_latte.name();
+				cafe_latte.price();
+				cafe_latte.hot_or_ice();
+
+			} else if (num == 3) {
+				Vanilla_latte vanilla_latte = new Vanilla_latte();
+				vanilla_latte.name();
+				vanilla_latte.price();
+				vanilla_latte.hot_or_ice();
+
+			} else if (num == 4) {
+				Frappuccino frappuccino = new Frappuccino();
+				frappuccino.name();
+				frappuccino.price();
+
+			} else if (num == 5) {
+				System.out.println("나가");
+			}
+			break;
+		}
+
+	}
+}

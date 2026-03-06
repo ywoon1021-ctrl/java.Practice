@@ -1,0 +1,23 @@
+import com.ky.product.Printer;
+import com.ky.product.Scanner;// 패키지 경로
+
+public class PMain {
+	public static void main(String[] args) {
+		// 프린터
+			// 이름, 가격
+		Printer printer = new Printer("샘송 프린터", 70);
+		System.out.println(printer);
+		// 스캐너
+			// 이름, 가격
+		Scanner scanner = new Scanner("샘송스캐너", 50);
+		java.util.Scanner sc2 = new java.util.Scanner(System.in);
+		System.out.println(scanner);
+		// 컴퓨터 
+			// 이름, 가격, cup, ram, hdd
+		
+		
+	
+		
+		
+	}
+}

@@ -1,0 +1,10 @@
+package template;
+
+public abstract class Car {
+
+	abstract void drive();
+	abstract void stop();
+	
+	
+	
+}

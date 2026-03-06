@@ -1,0 +1,8 @@
+
+public class Computer extends  {
+
+	private String cpu;
+	private int ram;
+	private int hdd;
+	
+}

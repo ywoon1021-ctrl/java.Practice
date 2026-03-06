@@ -1,0 +1,11 @@
+package template;
+
+
+public class CarTestMain {
+	public static void main(String[] args) {
+
+	System.out.println("자율주행 자동차-----");	
+	System.out.println("직접운전 자동차-----");	
+		
+	}
+}

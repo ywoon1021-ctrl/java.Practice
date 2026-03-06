@@ -1,0 +1,14 @@
+// 자동차 is a  사이버 트럭
+// 슈퍼 클래스(상위, 부모클래스) is a 서브 클래스
+
+
+public class IsAMain {
+	public static void main(String[] args) {
+		
+		
+		// 사람 = 이름, 나이			자기소개 (tostring)
+		// 학생 = 이름, 나이, 영어점수		자기소개기능
+		// 선생 = 이름, 나이, 과목		자기소개기능
+		
+	}
+}

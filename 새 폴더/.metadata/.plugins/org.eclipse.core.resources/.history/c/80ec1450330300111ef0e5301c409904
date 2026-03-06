@@ -1,0 +1,8 @@
+
+public class Phone {
+
+	int dsize;
+	int size;
+	int weight;
+
+}

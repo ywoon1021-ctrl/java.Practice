@@ -1,0 +1,24 @@
+
+public class Car {
+
+	// 모델명, 차량번호
+	String model = "";
+	int car_num = 0;
+	
+ 	public Car() {
+		// TODO Auto-generated constructor stub
+	}
+
+	public Car(String model, int car_num) {
+		super();
+		this.model = model;
+		this.car_num = car_num;
+	}
+
+ 	void info () {
+ 		System.out.println("모델명: "+ model);
+ 		System.out.println("차량번호:"+car_num);
+ 	}
+ 	
+ 	
+}

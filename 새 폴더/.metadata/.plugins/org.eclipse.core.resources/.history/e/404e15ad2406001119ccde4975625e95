@@ -1,0 +1,16 @@
+import java.util.HashMap;
+import java.util.Map;
+
+public class CMain05 {
+	public static void main(String[] args) {
+
+		// Map 계열 - hash MAp : 가변 사이즈, 순서 시스템 x 키-값쌍 
+		Map<String, Integer> m = new HashMap<String, Integer>();
+		
+		m.put("국밥", 500);
+		m.put("짬뽕", 700);
+		m.put("순두부찌개", 600);
+		
+		
+	}
+}

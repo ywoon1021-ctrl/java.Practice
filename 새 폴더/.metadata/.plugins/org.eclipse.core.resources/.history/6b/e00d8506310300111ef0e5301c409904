@@ -1,0 +1,17 @@
+
+public class Computer extends Product {
+
+	private String cpu;
+	private int ram;
+	private int hdd;
+	
+	@Override
+	void info() {
+		// TODO Auto-generated method stub
+		super.info();
+		System.out.println(cpu);
+		System.out.println(ram);
+		System.out.println(hdd);
+	}
+	
+}

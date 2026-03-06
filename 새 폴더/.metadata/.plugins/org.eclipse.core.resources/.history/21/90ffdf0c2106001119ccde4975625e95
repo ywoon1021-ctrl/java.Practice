@@ -1,0 +1,7 @@
+
+public class CMain04 {
+	// List 계열 	-ArrayList 	: 가변 배열
+	// Set 계열 	- Hashset	: 가변 배열 , 중복 자동 제거, 순서 랜덤
+	
+	
+}

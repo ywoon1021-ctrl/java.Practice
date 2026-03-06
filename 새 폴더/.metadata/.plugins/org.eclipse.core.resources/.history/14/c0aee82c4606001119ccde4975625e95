@@ -1,0 +1,20 @@
+package book;
+
+public class Bus {
+
+	int bus_number;
+	int passenger_count;
+	int money;
+	
+	public Bus(int bus_number) {
+		super();
+		this.bus_number = bus_number;
+	}
+	public void take(int money) {
+		this.money += money;
+		passenger_count++;
+		
+	}
+	
+	
+}

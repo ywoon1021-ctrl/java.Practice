@@ -1,0 +1,12 @@
+import java.util.ArrayList;
+
+public class CMain03 {
+	public static void main(String[] args) {
+
+		ArrayList<Student> students = new ArrayList<Student>();
+
+		Student s1 = new Student("ky", 10,10,10,10);
+		System.out.println(s1);
+	
+	}
+}

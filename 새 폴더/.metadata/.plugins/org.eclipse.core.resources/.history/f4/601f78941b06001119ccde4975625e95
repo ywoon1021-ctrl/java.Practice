@@ -1,0 +1,21 @@
+import java.util.ArrayList;
+
+public class CMain03 {
+	public static void main(String[] args) {
+
+		ArrayList<Student> students = new ArrayList<Student>();
+
+		Student s1 = new Student("ky", 10,10,10,10);
+		System.out.println(s1);
+		students.add(s1);
+		students.add("kg", 20,20,20,20);
+		students.add("kd", 30,30,30,30);
+		students.add("ks", 40,40,40,40);
+		students.add("ka", 50,50,50,50);
+		// 학생수
+		System.out.println(students.size());
+		// 첫번째 학생의 국어점수
+		System.out.println(students.get(0).getKor());
+		
+	}
+}

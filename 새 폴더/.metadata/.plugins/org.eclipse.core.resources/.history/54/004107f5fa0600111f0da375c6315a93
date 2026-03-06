@@ -1,0 +1,39 @@
+import java.io.InputStream;
+import java.io.InputStreamReader;
+import java.net.HttpURLConnection;
+import java.net.MalformedURLException;
+import java.net.URL;
+
+import org.json.simple.JSONObject;
+import org.json.simple.parser.JSONParser;
+
+public class KMain {
+	public static void main(String[] args) {
+
+		// https://dapi.kakao.com/v3/search/book
+		// Authorization: KakaoAK 7adf24414d994e75ab2d75acee26ceb2
+		// ${REST_API_KEY} => 플랫폼 키
+		// 7adf24414d994e75ab2d75acee26ceb2
+
+		try {
+			String url = "https://dapi.kakao.com/v3/search/book?query=harry";
+
+			URL u = new URL(url);
+			HttpURLConnection huc = (HttpURLConnection) u.openConnection(); //casting 처리
+			huc.addRequestProperty("Authorization", "KakaoAK 7adf24414d994e75ab2d75acee26ceb2");
+			
+			InputStream is = huc.getInputStream();
+			InputStreamReader isr = new InputStreamReader(is, "utf-8");	
+			
+			JSONParser jp = new JSONParser();
+			JSONObject kakao_data = (JSONObject) jp.parse(isr);
+			System.out.println(kakao_data);
+			
+			
+		} catch (Exception e) {
+
+			e.printStackTrace();
+		}
+
+	}
+}

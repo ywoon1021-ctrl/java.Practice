@@ -1,0 +1,36 @@
+
+public class Applegoods {
+	
+	String name;
+	int price;
+	String maker = "apple";
+	
+	
+	
+	public Applegoods() {
+		// TODO Auto-generated constructor stub
+	}
+	
+	
+	public Applegoods(String name, int price) {
+		super();
+		this.name = name;
+		this.price = price;
+		this.maker = maker;
+	}
+
+
+
+
+
+
+	void info () {
+		System.out.println(name);
+		System.out.println(price);
+		System.out.println(maker);
+		
+		
+	}
+	
+	
+}

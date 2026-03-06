@@ -1,0 +1,17 @@
+
+public class Sport_car extends Car {
+
+	public Sport_car(String model, int car_num) {
+		super(model, car_num);
+	}
+
+	@Override
+	void info() {
+		
+		super.info();
+	}
+	
+	
+	
+	
+}

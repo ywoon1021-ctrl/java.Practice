@@ -1,0 +1,20 @@
+interface Coffee{
+	public abstract void name();// 껍데기만 있는 메서드 _body {}가 없다 (추상 매서드).
+	void price(); //abstract 생략 가능
+	
+
+}
+
+
+// 인터페이스 -> 매게체.(페이스 사이에)
+
+
+public class IMain {
+	public static void main(String[] args) {
+		// 커피
+		
+
+		
+		
+	}
+}

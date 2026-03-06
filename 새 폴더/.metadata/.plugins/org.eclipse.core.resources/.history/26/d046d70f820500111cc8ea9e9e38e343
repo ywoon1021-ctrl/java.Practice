@@ -1,0 +1,26 @@
+// 추상클래스 vs 인터페이스
+// 공통점 : 인스턴스화 x
+//abstract class 추상클래스
+
+public abstract class Hero {
+	String name;
+	// 강제성, 규격화
+	abstract void attack();
+	
+	void fly() {
+		System.out.println("날아가기");
+		
+	}
+	
+}
+
+class Superman{
+	
+}
+class Ironman{
+	
+}
+class Hulk{
+	
+}
+

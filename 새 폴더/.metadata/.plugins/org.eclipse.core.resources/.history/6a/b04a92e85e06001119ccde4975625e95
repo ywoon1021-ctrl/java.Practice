@@ -1,0 +1,20 @@
+
+public class WMain {
+	public static void main(String[] args) {
+
+		// e7b1a57cd2158c8d195bfb24b7597bad
+		// https://api.openweathermap.org/data/2.5/weather?q=Sapporo&appid=e7b1a57cd2158c8d195bfb24b7597bad
+
+		// 자바로 원하는 결과만 출력 해보기
+
+		String url = "https://api.openweathermap.org/data/2.5/weather?q=Sapporo&appid=e7b1a57cd2158c8d195bfb24b7597bad";
+		try {
+			URL u = new URL(url);
+
+		} catch (Exception e) {
+			e.printStackTrace();
+		}
+
+	}
+
+}

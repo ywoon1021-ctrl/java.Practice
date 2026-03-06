@@ -1,0 +1,18 @@
+interface Coffee{
+	
+	
+}
+
+
+// 인터페이스 -> 매게체.(페이스 사이에)
+
+
+public class IMain {
+	public static void main(String[] args) {
+		// 커피
+		
+
+		
+		
+	}
+}

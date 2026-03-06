@@ -1,0 +1,16 @@
+
+public class HAMain02 {
+	public static void main(String[] args) {
+
+		//회사
+			// 회사명, 설립연도, 사옥 위치
+			// 정보출력
+		
+		// 제품
+			// 품명, 가격
+			// 정보출력
+		
+		
+	
+	}
+}

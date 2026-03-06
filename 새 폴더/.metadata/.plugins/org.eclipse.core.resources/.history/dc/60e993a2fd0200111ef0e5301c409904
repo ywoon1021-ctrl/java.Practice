@@ -1,0 +1,18 @@
+
+public class Applegoods {
+	
+	String name;
+	int price;
+	String maker = "apple";
+	
+	
+	void info () {
+		System.out.println(name);
+		System.out.println(price);
+		System.out.println(maker);
+		
+		
+	}
+	
+	
+}

@@ -1,0 +1,9 @@
+//Student is a human => 상속(extends) 가능
+public class Student extends Human {
+	int en_score;
+	
+	
+	
+	
+	
+}

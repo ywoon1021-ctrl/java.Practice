@@ -1,0 +1,12 @@
+package exam;
+
+class A{}
+class B extends A{}
+class C extends A{}
+class D extends B{}
+class E extends B{}
+class F extends A{}
+
+public class Ex_ABCD {
+
+}

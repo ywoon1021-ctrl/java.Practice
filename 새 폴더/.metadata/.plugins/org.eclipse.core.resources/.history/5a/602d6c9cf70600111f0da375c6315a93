@@ -1,0 +1,12 @@
+
+public class KMain {
+	public static void main(String[] args) {
+
+		// https://dapi.kakao.com/v2/search/cafe
+		// Authorization: KakaoAK 7adf24414d994e75ab2d75acee26ceb2
+		// ${REST_API_KEY} => 플랫폼 키
+		// 7adf24414d994e75ab2d75acee26ceb2
+		
+		
+	}
+}

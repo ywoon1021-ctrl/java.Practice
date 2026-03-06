@@ -1,0 +1,6 @@
+
+public class Taxi {
+
+	int pay = 0; 
+	
+}

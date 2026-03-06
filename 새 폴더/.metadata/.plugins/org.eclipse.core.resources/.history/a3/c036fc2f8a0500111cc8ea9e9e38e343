@@ -1,0 +1,13 @@
+package com.ky.product;
+
+public class Computer extends Product{
+
+	int cup;
+	int ram;
+	public Computer(String name, int price, int cup, int ram) {
+		super(name, price);
+		this.cup = cup;
+		this.ram = ram;
+	}
+	
+}

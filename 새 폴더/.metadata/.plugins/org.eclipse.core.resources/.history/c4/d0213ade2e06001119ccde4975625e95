@@ -1,0 +1,12 @@
+package exam;
+
+
+class Cat{}
+class Dog{}
+class Bird{}
+
+public class Sound {
+public static void main(String[] args) {
+	
+}
+}

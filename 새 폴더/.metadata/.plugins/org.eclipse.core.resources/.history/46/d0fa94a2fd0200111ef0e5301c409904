@@ -1,0 +1,21 @@
+
+public class SMain02 {
+public static void main(String[] args) {
+	// apple  쇼핑몰
+	// apple_goods
+	// 품명 : 아이폰 6s, 가격: 120, 제조사: 애플
+	Applegoods iphone =new Applegoods();
+	iphone.name = "아이폰6s";
+	iphone.price = 120;
+	iphone.info();
+	// 품명 : 아이패드, 가격: 150, 제조사: 애플
+	
+	// 품명 : 에어팟, 가격: 30, 제조사: 애플
+	
+	
+	
+	
+	
+}
+	
+}

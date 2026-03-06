@@ -1,0 +1,34 @@
+
+public class RSMain_02 {
+	public static void main(String[] args) {
+		//무한 루프
+		int z = 0;
+		int x = 0;
+		for (int i = 0; true; i++) {
+			System.out.println(i);
+		}
+		/*for (;;) {
+			System.out.println("test");
+		}*/
+		
+		
+		
+		for (;;) {
+			System.out.println("for문 무한루프: "+ z);
+			z++;
+			if (z==3) {
+				break;
+			}
+		}
+		
+		
+		while (true) {
+			System.out.println("while문 무한루프" + x);
+		x++;
+		if (x==3) {
+			break;
+		 }
+		}
+		
+	}
+}

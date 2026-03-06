@@ -1,0 +1,14 @@
+
+public class PMain {
+	public static void main(String[] args) {
+		// 프린터
+		// 이름, 가격
+		// 스캐너
+		// 이름, 가격
+		// 컴퓨터 
+		// 이름, 가격, cup, ram
+		
+		
+		
+	}
+}
